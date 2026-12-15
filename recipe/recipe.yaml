@@ -1,5 +1,5 @@
 context:
-  version: "2.16.0"
+  version: "2.17.0"
 
 package:
   name: hk
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/jdx/hk/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e3f1c65daba9a4d2c22b4e67900b32a13dd87ca829e94d92c8c757b3265db1ef
+  sha256: a8aebfd9da500d18b3d1faaf650c9b3357358f96aca0bba662de79d69a3ffb8e
 
 build:
   number: 0
